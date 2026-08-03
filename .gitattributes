@@ -5,3 +5,7 @@ apache_poi_pdfbox.zip filter=lfs diff=lfs merge=lfs -text
 7_5[[:space:]]research.rar filter=lfs diff=lfs merge=lfs -text
 antsdr.zip filter=lfs diff=lfs merge=lfs -text
 erims-docs.zip filter=lfs diff=lfs merge=lfs -text
+Internet[[:space:]]censorship[[:space:]]and[[:space:]]filtering[[:space:]]-[[:space:]]research[[:space:]]briefing.rar filter=lfs diff=lfs merge=lfs -text
+Internet.rar filter=lfs diff=lfs merge=lfs -text
+Fishing.rar filter=lfs diff=lfs merge=lfs -text
+censor.rar filter=lfs diff=lfs merge=lfs -text
